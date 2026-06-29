@@ -1,0 +1,276 @@
+{
+  "farming_tips": [
+    {
+      "id": "tip-1",
+      "created_at": "2026-04-10T10:00:00.000Z",
+      "contributor_name": "Joseph Kurian",
+      "region": "Idukki (Vandanmedu)",
+      "title": "Shade Management Before Southwest Monsoon",
+      "body": "Cardamom thrives under 40-60% filtered shade. Before the heavy Southwest monsoon starts in June, perform light canopy lopping of shade trees (like Karona or Jackfruit). This allows adequate light and air circulation, preventing fungal diseases like capsule rot (Azahukal) in wet conditions.",
+      "category": "cultivation",
+      "approved": true
+    },
+    {
+      "id": "tip-2",
+      "created_at": "2026-04-25T11:30:00.000Z",
+      "contributor_name": "Meenakshi Sundaram",
+      "region": "Bodhinayakkanur",
+      "title": "Rhizome Splitting vs. Seed Propagation",
+      "body": "While seed propagation takes 12-18 months in a nursery, rhizome splitting yields much faster harvests. Select healthy clumps with 2-3 growing shoots from high-yielding, disease-free clones. Plant them during early monsoon with generous organic mulch.",
+      "category": "cultivation",
+      "approved": true
+    },
+    {
+      "id": "tip-3",
+      "created_at": "2026-05-12T09:15:00.000Z",
+      "contributor_name": "Raju Gowda",
+      "region": "Coorg",
+      "title": "Maintaining 20-Day Picking Intervals",
+      "body": "Harvest only mature capsules that are pale green and firm to touch. Picking should be repeated at intervals of 20 to 25 days. If harvested too early, the dried pods look shriveled, thin-skinned, and lose their Bold grade designation at auction.",
+      "category": "harvest",
+      "approved": true
+    },
+    {
+      "id": "tip-4",
+      "created_at": "2026-05-28T14:40:00.000Z",
+      "contributor_name": "Shaji Thomas",
+      "region": "Wayanad",
+      "title": "Organic Management of Cardamom Thrips",
+      "body": "Thrips damage the capsule skin, creating rough scabs that ruin the green look and halve the auction value. Spray 5% Neem Seed Kernel Extract (NSKE) or garlic-neem oil spray at 21-day intervals when panicles start emerging.",
+      "category": "pest-management",
+      "approved": true
+    },
+    {
+      "id": "tip-5",
+      "created_at": "2026-06-15T08:20:00.000Z",
+      "contributor_name": "Ananya Hegde",
+      "region": "Sirsi",
+      "title": "Bordeaux Mixture for Root Rot Control",
+      "body": "Root rot (clump rot) is devastating in high rainfall zones. Apply 1% Bordeaux mixture to the collar region and drench the soil around the plants at the onset of monsoon. Ensure proper drainage in the subsoil to prevent water stagnation.",
+      "category": "pest-management",
+      "approved": true
+    },
+    {
+      "id": "tip-s9te46meu",
+      "created_at": "2026-06-29T01:30:48.672Z",
+      "contributor_name": "ramprasad",
+      "region": "west bengal",
+      "title": "soil",
+      "body": "hlo i have a issue",
+      "category": "cultivation",
+      "approved": false
+    }
+  ],
+  "market_prices": [
+    {
+      "id": "price-1",
+      "created_at": "2026-03-05T18:30:00.000Z",
+      "region": "Idukki (Vandanmedu)",
+      "grade": "8mm Bold",
+      "price_per_kg": 2450,
+      "reported_date": "2026-03-05",
+      "notes": "Auction prices stable with decent export inquiries.",
+      "approved": true
+    },
+    {
+      "id": "price-2",
+      "created_at": "2026-03-05T18:40:00.000Z",
+      "region": "Idukki (Vandanmedu)",
+      "grade": "Alleppey Green Extra Bold",
+      "price_per_kg": 2150,
+      "reported_date": "2026-03-05",
+      "notes": "Good arrivals at the Spices Board e-auction.",
+      "approved": true
+    },
+    {
+      "id": "price-3",
+      "created_at": "2026-03-12T18:30:00.000Z",
+      "region": "Idukki (Vandanmedu)",
+      "grade": "8mm Bold",
+      "price_per_kg": 2480,
+      "reported_date": "2026-03-12",
+      "notes": "Slight price uptick due to Ramzan festival export demand.",
+      "approved": true
+    },
+    {
+      "id": "price-4",
+      "created_at": "2026-03-12T18:40:00.000Z",
+      "region": "Idukki (Vandanmedu)",
+      "grade": "Alleppey Green Extra Bold",
+      "price_per_kg": 2180,
+      "reported_date": "2026-03-12",
+      "notes": "",
+      "approved": true
+    },
+    {
+      "id": "price-5",
+      "created_at": "2026-03-20T18:30:00.000Z",
+      "region": "Bodhinayakkanur",
+      "grade": "8mm Bold",
+      "price_per_kg": 2520,
+      "reported_date": "2026-03-20",
+      "notes": "Traders bidding aggressively for bold grades.",
+      "approved": true
+    },
+    {
+      "id": "price-6",
+      "created_at": "2026-03-20T18:35:00.000Z",
+      "region": "Bodhinayakkanur",
+      "grade": "Alleppey Green",
+      "price_per_kg": 1820,
+      "reported_date": "2026-03-20",
+      "notes": "Average arrivals graded AG seeing strong bidding.",
+      "approved": true
+    },
+    {
+      "id": "price-7",
+      "created_at": "2026-04-02T18:30:00.000Z",
+      "region": "Idukki (Vandanmedu)",
+      "grade": "8mm Bold",
+      "price_per_kg": 2590,
+      "reported_date": "2026-04-02",
+      "notes": "Drought conditions in some growing tracts pushing futures up.",
+      "approved": true
+    },
+    {
+      "id": "price-8",
+      "created_at": "2026-04-02T18:40:00.000Z",
+      "region": "Idukki (Vandanmedu)",
+      "grade": "Alleppey Green Extra Bold",
+      "price_per_kg": 2240,
+      "reported_date": "2026-04-02",
+      "notes": "",
+      "approved": true
+    },
+    {
+      "id": "price-9",
+      "created_at": "2026-04-15T18:30:00.000Z",
+      "region": "Bodhinayakkanur",
+      "grade": "8mm Bold",
+      "price_per_kg": 2640,
+      "reported_date": "2026-04-15",
+      "notes": "Low arrivals. Premium quality command premium price.",
+      "approved": true
+    },
+    {
+      "id": "price-10",
+      "created_at": "2026-04-15T18:35:00.000Z",
+      "region": "Bodhinayakkanur",
+      "grade": "Alleppey Green",
+      "price_per_kg": 1890,
+      "reported_date": "2026-04-15",
+      "notes": "Steady export demand.",
+      "approved": true
+    },
+    {
+      "id": "price-11",
+      "created_at": "2026-05-01T18:30:00.000Z",
+      "region": "Idukki (Vandanmedu)",
+      "grade": "8mm Bold",
+      "price_per_kg": 2710,
+      "reported_date": "2026-05-01",
+      "notes": "First pre-monsoon showers started. Prices remain elevated.",
+      "approved": true
+    },
+    {
+      "id": "price-12",
+      "created_at": "2026-05-01T18:40:00.000Z",
+      "region": "Idukki (Vandanmedu)",
+      "grade": "Alleppey Green Extra Bold",
+      "price_per_kg": 2350,
+      "reported_date": "2026-05-01",
+      "notes": "Strong domestic wedding season demand.",
+      "approved": true
+    },
+    {
+      "id": "price-13",
+      "created_at": "2026-05-15T18:30:00.000Z",
+      "region": "Bodhinayakkanur",
+      "grade": "8mm Bold",
+      "price_per_kg": 2680,
+      "reported_date": "2026-05-15",
+      "notes": "A minor price adjustment after recent highs.",
+      "approved": true
+    },
+    {
+      "id": "price-14",
+      "created_at": "2026-05-15T18:35:00.000Z",
+      "region": "Bodhinayakkanur",
+      "grade": "Alleppey Green",
+      "price_per_kg": 1940,
+      "reported_date": "2026-05-15",
+      "notes": "",
+      "approved": true
+    },
+    {
+      "id": "price-15",
+      "created_at": "2026-06-01T18:30:00.000Z",
+      "region": "Idukki (Vandanmedu)",
+      "grade": "8mm Bold",
+      "price_per_kg": 2610,
+      "reported_date": "2026-06-01",
+      "notes": "Monsoon arrivals are starting to form expectations.",
+      "approved": true
+    },
+    {
+      "id": "price-16",
+      "created_at": "2026-06-01T18:40:00.000Z",
+      "region": "Idukki (Vandanmedu)",
+      "grade": "Alleppey Green Extra Bold",
+      "price_per_kg": 2280,
+      "reported_date": "2026-06-01",
+      "notes": "Market is adjusting sideways.",
+      "approved": true
+    },
+    {
+      "id": "price-17",
+      "created_at": "2026-06-15T18:30:00.000Z",
+      "region": "Idukki (Vandanmedu)",
+      "grade": "8mm Bold",
+      "price_per_kg": 2580,
+      "reported_date": "2026-06-15",
+      "notes": "Monsoon active across Kerala.",
+      "approved": true
+    },
+    {
+      "id": "price-18",
+      "created_at": "2026-06-15T18:40:00.000Z",
+      "region": "Idukki (Vandanmedu)",
+      "grade": "Alleppey Green Extra Bold",
+      "price_per_kg": 2240,
+      "reported_date": "2026-06-15",
+      "notes": "",
+      "approved": true
+    },
+    {
+      "id": "price-19",
+      "created_at": "2026-06-25T18:30:00.000Z",
+      "region": "Wayanad",
+      "grade": "8mm Bold",
+      "price_per_kg": 2550,
+      "reported_date": "2026-06-25",
+      "notes": "Moderate trading volumes reported locally.",
+      "approved": true
+    },
+    {
+      "id": "price-20",
+      "created_at": "2026-06-25T18:35:00.000Z",
+      "region": "Wayanad",
+      "grade": "Alleppey Green",
+      "price_per_kg": 1850,
+      "reported_date": "2026-06-25",
+      "notes": "",
+      "approved": true
+    },
+    {
+      "id": "price-21",
+      "created_at": "2026-06-26T18:30:00.000Z",
+      "region": "Idukki (Vandanmedu)",
+      "grade": "Mixed / Light",
+      "price_per_kg": 1350,
+      "reported_date": "2026-06-26",
+      "notes": "Low grade pod mix, steady local retail buying.",
+      "approved": true
+    }
+  ]
+}

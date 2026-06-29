@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-plantation: #1B3A2B;
+  --color-leaf: #5B8C5A;
+  --color-pod-gold: #C9A86A;
+  --color-parchment: #F2EDE1;
+  --color-rust-clay: #A8512E;
+  --color-ink: #1A1A16;
+}
+
+body {
+  background-color: #F2EDE1; /* --color-parchment */
+  color: #1A1A16; /* --color-ink */
+  font-family: var(--font-sans);
+}
+
+/* Accessible focus states */
+button:focus-visible, 
+a:focus-visible, 
+input:focus-visible, 
+textarea:focus-visible, 
+select:focus-visible {
+  outline: 2px solid var(--color-rust-clay);
+  outline-offset: 2px;
+}
